@@ -1,4 +1,4 @@
-.studio.fp{max-width:1190px;padding-top:28px}
+.studio.fp{max-width:1190px;padding-top:28px;padding-bottom:0}
 .studio .fp-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:26px;background:linear-gradient(115deg,#fff7f2,#ffe6cb);margin:0 0 56px}
 .fp-art{position:absolute;right:0;bottom:0;width:61%;height:100%;z-index:-1;mask-image:linear-gradient(90deg,transparent 0%,black 33%)}
 .fp-copy{padding:clamp(32px,5vw,66px);max-width:65%}
@@ -51,7 +51,7 @@
 
 /* Each track contains two identical lists. Move exactly one list per cycle. */
 .fp .fp-hero { margin-bottom: clamp(24px, 3vw, 38px); }
-.fp .targets { margin: 0 0 44px; padding-bottom: 30px; border-bottom: 1px solid #ebe3e6; }
+.fp .targets { margin: 0; padding-bottom: 32px; }
 .targets-title { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; }
 .fp .targets-title h2 { margin: 0; color: #8c173b; font-size: 12px; font-weight: 700; line-height: 1.5; text-transform: uppercase; letter-spacing: .1em; }
 .fp .targets-title button { display: grid; place-items: center; flex: none; width: 30px; height: 30px; padding: 0; color: #8c173b; border: 1px solid #ead7dc; background: transparent; border-radius: 50%; cursor: pointer; }
@@ -68,7 +68,7 @@
 @keyframes target-drift { to { transform: translateX(-50%); } }
 @media (max-width: 600px) {
   .fp .targets-title h2 { font-size: 10.5px; letter-spacing: .075em; }
-  .fp .targets { margin-bottom: 28px; padding-bottom: 22px; }
+  .fp .targets { padding-bottom: 22px; }
   .targets-title { margin-bottom: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -15,7 +15,7 @@ export function SiteHeader() {
   const pathname = usePathname();
   return <header className="cv-header"><div className="cv-nav-inner">
     <Link href="/" className="cv-logo" aria-label="CppValley home"><BrandLockup tone="light" /></Link>
-    <nav className="cv-main-nav" aria-label="Main navigation">
+    {pathname !== "/" && <nav className="cv-main-nav" aria-label="Main navigation">
       {navigation.map(([label,href]) => {
         const active = pathname === href || pathname.startsWith(href + "/");
         return <Link href={href} key={href}
@@ -24,7 +24,7 @@ export function SiteHeader() {
           {label}
         </Link>;
       })}
-    </nav>
+    </nav>}
     <AccountLink />
   </div></header>;
 }

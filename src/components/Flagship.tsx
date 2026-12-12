@@ -18,29 +18,19 @@ function Terrain(){
  </svg>;
 }
 
-export function Flagship({home=false}:{home?:boolean}){
+export function Flagship(){
  const modules=courses.hft.modules;
  return <section className="fp-hero">
    <Terrain/>
    <div className="fp-copy">
-    <span className="overline">Flagship video course · Coming soon</span>
+    <span className="overline">Flagship video course</span>
     <h1>HFT C++<br/><em>Engineering</em></h1>
     <p>Learn to write correct C++, measure it in nanoseconds and explain every decision in a trading systems interview.</p>
     <div className="studio-actions">
-     <Link className="action" href={home?"/courses/hft":"#guided"}>{home?"Explore the course":"Join the waitlist"}</Link>
-     <Link href={home?"/courses/hft#guided":"#syllabus"}>{home?"Join the waitlist":"Browse syllabus"}</Link>
+     <Link className="action" href="/courses/hft">Explore the course</Link>
     </div>
-    <small>{modules.length} subjects · {modules.flatMap(m=>m.lessons).length} planned video lessons</small>
+    <small>{modules.length} subjects · {modules.flatMap(m=>m.lessons).length} lecture outlines</small>
    </div>
  </section>;
 }
 
-export function SubjectLinks(){
- return <section className="subjects">
-  <span className="overline">HFT C++ Engineering</span>
-  <h2>Browse by subject</h2>
-  <div>{courses.hft.modules.map((m,i)=><Link key={m.name} href={"/courses/hft?module="+(i+1)+"#syllabus"}>
-   <span>{m.name}</span><small>{m.lessons.length} lessons</small>
-  </Link>)}</div>
- </section>;
-}

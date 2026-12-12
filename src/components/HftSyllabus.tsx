@@ -42,9 +42,8 @@ export function HftSyllabus({modules,unit,lesson}:Props){
   <div className="lc-head">
    <div><div className="lc-crumb"><Link href="/">CppValley</Link><span>/</span> Lecture catalogue</div>
     <h1>HFT C++ Engineering</h1>
-    <div className="lc-meta"><span>{modules.length} subjects</span><span>{all.length} lectures</span><span>Videos in development</span></div>
+    <div className="lc-meta"><span>{modules.length} subjects</span><span>{all.length} lecture outlines</span></div>
    </div>
-   <a href="#guided" className="action">Join the waitlist</a>
   </div>
   <div className="lc-layout" id="syllabus">
    <aside className="lc-side">

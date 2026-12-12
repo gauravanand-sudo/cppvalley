@@ -1,3 +1,3 @@
 import { Course } from "@/components/Studio";
-export const metadata = {title:"HFT C++ · Build a tick replay engine", description:"Build a C++20 replay engine with a free file ownership lab and 28 daily tasks.",alternates:{canonical:"/courses/hft"}};
+export const metadata = {title:"HFT C++ Engineering Video Course", description:"Learn how C++ object lifetimes, CPU caches and memory ordering shape the path from market data to an order.",alternates:{canonical:"/courses/hft"}};
 export default function Page(){ return <Course id="hft"/>; }

@@ -48,7 +48,7 @@ export function Tracker({id}:{id:Track|"coding"}){
 
 export function Interest({id}:{id:Track}){
  const client=getSupabaseClient();
- const key="cppvalley_"+id+"_interest";
+ const key="cppvalley_"+id+"_video_interest";
  const [mode,setMode]=useState<"check"|"guest"|"joined"|"open"|"busy"|"failed">("check");
  useEffect(()=>{
    if(!client)return;
@@ -69,7 +69,7 @@ export function Interest({id}:{id:Track}){
    }catch{setMode("failed")}
  }
  if(!client)return <a href={channel}>Follow course releases on YouTube</a>;
- if(mode==="guest")return <Link className="action" href={"/login?track="+id}>Sign in to join the list</Link>;
+ if(mode==="guest")return <Link className="action" href={"/login?track="+id}>Sign in to join the waitlist</Link>;
  if(mode==="failed")return <p role="alert">Could not verify your preference. Reload to retry or <a href={channel}>follow on YouTube</a>.</p>;
  return <div aria-live="polite">{mode==="joined"&&<p>You are on the {tracks[id].label} interest list.</p>}<button className="action" disabled={mode==="busy"||mode==="check"} onClick={toggle}>{mode==="joined"?"Leave interest list":mode==="open"?"Email me at launch":mode==="busy"?"Saving…":"Checking account…"}</button></div>;
 }

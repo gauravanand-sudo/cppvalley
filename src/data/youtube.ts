@@ -24,7 +24,7 @@ export const youtubeSeries: YoutubeSeries[] = [
     title: "Core C++ Interview Series",
     audience: "Students and engineers preparing for Adobe-level C++ interview depth.",
     description:
-      "Deep C++ interview explanations around virtual functions, virtual destructors, constructors, default constructors and ownership. Try the ownership lab in the HFT C++ project.",
+      "Deep C++ interview explanations around virtual functions, virtual destructors, constructors, default constructors and ownership.",
     seoKeywords: [
       "C++ interview videos",
       "virtual functions C++",

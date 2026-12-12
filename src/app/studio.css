@@ -43,3 +43,18 @@
 .studio-note{display:block;font-weight:650;margin:24px 0 8px}
 .studio textarea{display:block;width:100%;min-height:95px;margin-top:10px;border:1px solid #d4cdd2;border-radius:10px;padding:12px;font-weight:400;color:inherit;background:white}
 @media(max-width:760px){.studio-grid{grid-template-columns:1fr}.studio{padding:0 18px 40px}.studio-intro{padding:45px 0 32px}.studio-intro p{font-size:1rem}.studio-pad{padding:23px}.studio-art{height:108px}.studio-actions{gap:14px}.studio .action{padding:13px 16px}.studio-task{gap:8px}.studio pre{padding:16px;font-size:.83rem}.studio.course{padding-top:36px}}
+
+.studio #preview{scroll-margin-top:110px;margin-bottom:32px}
+.studio #preview iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:16px;background:#231e22}
+.studio .syllabus{background:white;border:1px solid #e6e1e4;border-radius:18px;overflow:hidden}
+.studio .syllabus details{margin:0}
+.studio .syllabus details+details{border-top:1px solid #ebe6e8}
+.studio .syllabus summary{padding:22px;display:flex;gap:15px;align-items:center;color:#272329;font-size:1.06rem}
+.studio .syllabus summary::-webkit-details-marker{display:none}
+.studio .syllabus summary span{color:var(--accent);font-size:.85rem;font-variant-numeric:tabular-nums}
+.studio .syllabus summary:after{content:"+";margin-left:auto;font-size:1.3rem;color:var(--accent)}
+.studio .syllabus details[open] summary{background:var(--tint)}
+.studio .syllabus details[open] summary:after{content:"−"}
+.studio .syllabus ol{margin:12px 20px 18px 32px;padding-left:20px}
+.studio .syllabus li{padding:10px 4px;line-height:1.5;color:#544d52;font-size:1rem}
+.studio .syllabus li::marker{color:var(--accent);font-size:.86rem}

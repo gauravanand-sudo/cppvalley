@@ -9,7 +9,7 @@ const navigation = [
   ["HFT C++", "/courses/hft"],
   ["AI Systems", "/courses/ai"],
   ["Coding & CP", "/problems"],
-  ["Videos", "/videos"],
+
 ] as const;
 
 export function SiteHeader() {

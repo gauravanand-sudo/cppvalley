@@ -25,14 +25,14 @@ export default function Image() {
             HFT C++ & AI Systems
           </div>
           <div style={{ fontSize: 34, color: "#f5cad7", maxWidth: 940 }}>
-            Two projects · Free daily trackers
+            Video courses for systems engineers
           </div>
         </div>
         <div style={{ display: "flex", gap: 16, fontSize: 24, color: "#ffabc1" }}>
           <span>Courses</span>
           <span>Interview Questions</span>
           <span>Blog Notes</span>
-          <span>Daily labs</span>
+          <span>Coding practice</span>
         </div>
       </div>
     ),

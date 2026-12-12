@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import { tracks, ids, type Track } from "@/data/studio";
-import { Tracker, Interest } from "./Tracker";
+import { ids, type Track } from "@/data/studio";
+import { Interest } from "./Tracker";
 
 function Illustration({id}:{id:Track}){
   const hft=id==="hft";
@@ -17,46 +17,41 @@ function Illustration({id}:{id:Track}){
   </svg>;
 }
 
+import { courses, released } from "@/data/video-courses";
+import { VideoSyllabus } from "./VideoSyllabus";
+
 export function StudioHome(){
  return <><SiteHeader/><main className="studio">
-   <div className="studio-intro"><span className="overline">CppValley / Project courses</span>
-     <h1>Build a system you<br/>can <em>defend.</em></h1>
-     <p>Pick one project. Follow a daily build plan. Walk into your next interview with working code and measurements you can explain.</p>
+   <div className="studio-intro"><span className="overline">CppValley / Video courses</span>
+     <h1>From first principles<br/>to <em>production.</em></h1>
+     <p>Two video courses for engineers who want to understand how systems work, explain difficult tradeoffs and prepare for technical interviews.</p>
    </div>
    <div className="studio-grid">{ids.map(id=>{
-     const t=tracks[id];
+     const t=courses[id], available=released(id).length;
      return <article key={id} className={"studio-card "+id}>
        <Illustration id={id}/>
        <div className="studio-pad">
-         <span className="overline">{t.label} · 4 weeks</span>
+         <span className="overline">Video course · {t.modules.length} modules</span>
          <h2>{t.title}</h2><p>{t.intro}</p>
-         <div className="studio-actions"><Link className="action" href={"/courses/"+id}>Start free lab</Link><Link href={"/courses/"+id+"#tracker"}>Open tracker</Link></div>
+         <div className="studio-actions"><Link className="action" href={"/courses/"+id}>{available?"Watch preview":"View syllabus"}</Link><Link href={"/courses/"+id+"#guided"}>Join waitlist</Link></div>
        </div>
      </article>;
    })}</div>
-   <div className="studio-row"><div><h2>Practise alongside your project</h2><p>One coding schedule for both tracks, with C++ problems and timed contests.</p></div><Link href="/problems">Coding & CP</Link></div>
-   <div className="studio-row"><div><h2>Inside CppValley</h2><p>Watch C++ ownership, cache behaviour and concurrency explained in code.</p></div><Link href="/videos">Watch lessons</Link></div>
-   <p className="fine">Both trackers and first labs are free. Guided courses are in development.</p>
+   <div className="studio-row"><div><h2>Coding & competitive programming</h2><p>Practise C++ problems and timed contests alongside either course.</p></div><Link href="/problems">Open practice</Link></div>
  </main><SiteFooter/></>;
 }
 
 export function Course({id}:{id:Track}){
- const t=tracks[id];
+ const t=courses[id];
  return <><SiteHeader/><main className={"studio course "+id}>
-  <span className="overline">{t.label} / Project course</span>
-  <h1>{t.title}</h1><p>{t.intro}</p><p className="fine">{t.tools} · 28 daily tasks</p>
-  <div className="studio-actions"><a className="action" href="#lab">Try the free lab</a><a href="#tracker">Daily tracker</a><a href="#guided">Guided course</a></div>
-  <section className="studio-card studio-pad" id="lab">
-   <span className="overline">Day 1 · Free lab</span><h2>{t.sample}</h2>
-   <p>{t.question}</p><pre><code>{t.code}</code></pre>
-   <p>{t.check}</p><details><summary>Check your reasoning</summary><p>{t.answer}</p></details>
-   {id==="hft"&&<a href="https://www.youtube.com/watch?v=0wb01KTkKDo">Watch CppValley build unique_ptr on YouTube</a>}
-  </section>
-  <Tracker id={id}/>
-  <section id="guided" className="studio-card studio-pad"><span className="overline">Planned paid course</span>
-    <h2>Build it with a guide</h2><p>{t.pitch}</p><p>The tracker is yours to use now. Join the interest list for a launch email with the price and syllabus. No payment today.</p>
+  <span className="overline">Video course · In development</span>
+  <h1>{t.title}</h1><p>{t.intro}</p><p className="fine">{t.audience}</p>
+  <div className="studio-actions"><a className="action" href="#guided">Join the waitlist</a><a href="#syllabus">Explore {t.modules.length} modules</a></div>
+  <VideoSyllabus id={id}/>
+  <section id="guided" className="studio-card studio-pad"><span className="overline">Course waitlist</span>
+    <h2>Get the launch announcement</h2><p>Join the list for {t.title}. We’ll email you the release date and price when enrollment opens. No payment today.</p>
     <Interest id={id}/>
   </section>
-  <div className="studio-row"><Link href="/problems">Coding & CP</Link><Link href={id==="hft"?"/hft-interview-prep":"/practice-labs"}>{id==="hft"?"HFT interview practice":"GPU & AI lab briefs"}</Link></div>
+  <div className="studio-row"><Link href="/">Both courses</Link><Link href="/problems">Coding & CP</Link></div>
  </main><SiteFooter/></>;
 }

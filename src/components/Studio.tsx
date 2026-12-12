@@ -7,7 +7,8 @@ import { Interest } from "./Tracker";
 import { Flagship, PathLinks } from "./Flagship";
 import { HftSyllabus } from "./HftSyllabus";
 import { curriculum } from "@/data/flagship";
-import { Suspense } from "react";
+import { courses } from "@/data/video-courses";
+import { VideoSyllabus } from "./VideoSyllabus";
 
 export function StudioHome(){
  return <><SiteHeader/><main className="studio fp">
@@ -18,12 +19,12 @@ export function StudioHome(){
  </main><SiteFooter/></>;
 }
 
-export function Course({id}:{id:Track}){
+export function Course({id,unit=1}:{id:Track;unit?:number}){
  const t=courses[id];
  return <><SiteHeader/><main className={id==="hft"?"studio fp":"studio course ai"}>
   {id==="hft"?<>
    <Flagship/>
-   <Suspense fallback={<p>Loading syllabus…</p>}><HftSyllabus modules={curriculum}/></Suspense>
+   <HftSyllabus modules={curriculum} unit={unit}/>
    <PathLinks/>
   </>:<>
   <span className="overline">Video course · In development</span>

@@ -1,15 +1,14 @@
 "use client";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
+
 import { useEffect, useState } from "react";
 import type { curriculum } from "@/data/flagship";
 import { previews, released } from "@/data/video-courses";
 
 const key="cppvalley-hft-assessment-v1";
 const num=(n:number)=>String(n).padStart(2,"0");
-export function HftSyllabus({modules}:{modules:typeof curriculum}){
- const query=useSearchParams();
- const idx=Number(query.get("module"))-1;
+export function HftSyllabus({modules,unit}:{modules:typeof curriculum;unit:number}){
+ const idx=unit-1;
  useEffect(()=>{
   if(modules[idx] && window.location.hash==="#syllabus")document.getElementById("unit-"+(idx+1))?.scrollIntoView();
  },[idx,modules]);

@@ -32,7 +32,7 @@ export default function Image() {
           <span>Courses</span>
           <span>Interview Questions</span>
           <span>Blog Notes</span>
-          <span>Coding practice</span>
+          <span>Lecture catalogue</span>
         </div>
       </div>
     ),

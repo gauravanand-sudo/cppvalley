@@ -8,7 +8,6 @@ import { BrandLockup } from "@/components/BrandLockup";
 const navigation = [
   ["HFT C++", "/courses/hft"],
   ["AI Systems", "/courses/ai"],
-  ["Coding & CP", "/problems"],
 
 ] as const;
 
@@ -18,8 +17,7 @@ export function SiteHeader() {
     <Link href="/" className="cv-logo" aria-label="CppValley home"><BrandLockup tone="light" /></Link>
     <nav className="cv-main-nav" aria-label="Main navigation">
       {navigation.map(([label,href]) => {
-        const active = pathname === href || pathname.startsWith(href + "/") ||
-          (href === "/problems" && pathname.startsWith("/practice"));
+        const active = pathname === href || pathname.startsWith(href + "/");
         return <Link href={href} key={href}
           className={active ? "cv-nav-current" : undefined}
           aria-current={active ? "page" : undefined}>

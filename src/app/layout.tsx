@@ -12,6 +12,7 @@ import "./career-paths.css";
 import "./focus-ui.css";
 import "./studio.css";
 import "./flagship.css";
+import "./lectures.css";
 
 const sans = Inter({subsets:["latin"],variable:"--font-sans",display:"swap"});
 const display = Manrope({subsets:["latin"],variable:"--font-display",display:"swap"});
@@ -20,13 +21,13 @@ export const metadata:Metadata={
   metadataBase:new URL("https://cppvalley.com"),
   applicationName:"CppValley",
   title:{default:"CppValley — HFT C++ Engineering",template:"%s · CppValley"},
-  description:"Explore our flagship HFT C++ video course, from C++ fundamentals to low-latency systems, coding practice and mock interviews.",
+  description:"Explore our flagship HFT C++ video course, from C++ fundamentals to low-latency systems and trading architecture.",
   keywords:["quant C++ interview","HFT software engineer","CUDA programming","GPU performance engineer","AI inference engineer","distributed AI systems","AI architect","C++ concurrency","low latency C++","LLM model serving"],
   authors:[{name:"CppValley",url:"https://www.youtube.com/@cppvalley"}],
   creator:"CppValley",publisher:"CppValley",
   alternates:{types:{"application/rss+xml":[{url:"https://cppvalley.com/rss.xml",title:"CppValley Engineering Notes"}]}},
-  openGraph:{title:"CppValley — HFT C++ Engineering",description:"Explore our flagship HFT C++ video course, from C++ fundamentals to low-latency systems, coding practice and mock interviews.",url:"https://cppvalley.com",siteName:"CppValley",type:"website",images:[{url:"/opengraph-image",width:1200,height:630,alt:"CppValley"}]},
-  twitter:{card:"summary_large_image",title:"CppValley — HFT C++ Engineering",description:"Explore our flagship HFT C++ video course, from C++ fundamentals to low-latency systems, coding practice and mock interviews.",images:["/opengraph-image"]},
+  openGraph:{title:"CppValley — HFT C++ Engineering",description:"Explore our flagship HFT C++ video course, from C++ fundamentals to low-latency systems and trading architecture.",url:"https://cppvalley.com",siteName:"CppValley",type:"website",images:[{url:"/opengraph-image",width:1200,height:630,alt:"CppValley"}]},
+  twitter:{card:"summary_large_image",title:"CppValley — HFT C++ Engineering",description:"Explore our flagship HFT C++ video course, from C++ fundamentals to low-latency systems and trading architecture.",images:["/opengraph-image"]},
   robots:{index:true,follow:true},icons:{icon:"/favicon.svg",shortcut:"/favicon.svg"},
 };
 export const viewport:Viewport={themeColor:"#b01443",colorScheme:"light"};

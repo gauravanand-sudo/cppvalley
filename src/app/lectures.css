@@ -1,0 +1,63 @@
+.studio.lectures{max-width:1190px;--line:#eae5e7;--sub:#746b71;--accent:#a40c39}
+.lc-head,.lc-title,.lc-meta,.lc-search,.lc-crumb{display:flex;align-items:center}
+.lc-head{justify-content:space-between;gap:24px;padding:40px 0 32px;border-bottom:1px solid var(--line)}
+.lc-crumb{color:var(--sub);font-size:.88rem;gap:12px}
+.lc-crumb span{color:#bfb4bb}
+.lectures .lc-head h1{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.055em;line-height:1.12;margin:14px 0}
+.lc-meta{flex-wrap:wrap;gap:8px 14px;font-size:.93rem;color:#5f555b}
+.lc-meta span+span:before{content:"·";color:#9a858d;margin-right:14px}
+.lc-meta span:last-child{color:var(--accent)}
+.lc-head .action{flex-shrink:0}
+.lc-layout{display:grid;grid-template-columns:minmax(230px,28%) minmax(0,1fr);gap:clamp(24px,4vw,58px);padding:32px 0;scroll-margin-top:74px}
+.lc-side{align-self:start;position:sticky;top:80px;max-height:calc(100dvh - 96px);overflow:auto;scrollbar-width:thin}
+.lectures .lc-side h2{font:750 .8rem/1.5 var(--font-sans),sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--sub);margin:0 0 12px 14px}
+.lectures .lc-side button{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;text-align:left;color:#574e54;font-size:.94rem;font-weight:530;line-height:1.4;background:transparent;width:100%;border:0;border-radius:11px;margin:2px 0}
+.lectures .lc-side button:hover,.lc-list button:hover{background:#f8f4f6}
+.lectures .lc-side button[aria-pressed=true]{background:#fbe7ed;color:var(--accent);font-weight:720}
+.lectures .lc-side button small{font-size:.85rem;font-variant-numeric:tabular-nums;color:inherit}
+.lc-search{color:var(--sub);padding:0 16px;gap:12px;border-radius:13px;border:1px solid #ded7dc;background:#fff}
+.lc-search:focus-within{border-color:#ac3057;box-shadow:0 0 0 3px #fce7ef}
+.lc-search input{font:inherit;width:100%;min-width:0;height:48px;background:transparent;color:#282226;border:0;padding:0;outline:none}
+.lc-title{justify-content:space-between;gap:10px;margin:26px 0 16px}
+.lectures .lc-title h2{font-size:clamp(1.35rem,2vw,1.7rem);margin:0;line-height:1.22}
+.lc-title small,.lc-list small{flex:none;font-weight:450;color:var(--sub);white-space:nowrap}
+.lc-list{background:white;border-radius:18px;border:1px solid var(--line);overflow:hidden}
+.lc-list:empty{display:none}
+.lc-list article{scroll-margin-top:85px}
+.lc-list article+article{border-top:1px solid var(--line)}
+.lectures .lc-list h3{margin:0}
+.lectures .lc-list button{display:flex;align-items:center;gap:16px;width:100%;padding:19px 22px;color:#31272e;text-align:left;font-weight:620;font-size:1rem;border:0;background:white}
+.lc-list button:hover{background:#fcf7fa}
+.lc-name{flex:1;min-width:0;overflow-wrap:anywhere}
+.lc-name small{display:block;white-space:normal;margin-bottom:5px}
+.lc-num{font-size:.84rem;color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:.03em;min-width:25px}
+.lc-list svg{color:var(--sub);flex:none}
+.lectures .lc-list .lc-open button{color:var(--accent);background:#fff4f7}
+.lc-open svg{transform:rotate(180deg)}
+.lc-topics{padding:10px 24px 18px 60px}
+.lc-topics ul{padding:0 0 0 18px;margin:0}
+.lc-topics li{line-height:1.5;font-size:.97rem;color:#554c52;padding:6px 0 6px 4px;overflow-wrap:anywhere}
+.lc-topics li::marker{color:#c15b78}
+.lc-topics li small{white-space:normal}
+.lc-topics iframe{border:none;width:100%;aspect-ratio:16/9;border-radius:10px;margin:10px 0}
+.lc-empty{padding:24px;text-align:center}
+.lectures .lc-next,.lectures .lc-empty button{background:none;border:0;padding:8px 0}
+.lectures .lc-next{margin-top:12px;text-align:left}
+.lc-mobile{display:none}
+.lectures #guided{background:linear-gradient(105deg,#fff5f3,#fff9f4);border-color:#f3dfda;margin-top:12px}
+@media(max-width:800px){
+.lc-layout{display:block;padding:20px 0;scroll-margin-top:108px}
+.lc-side{display:none}
+.lc-mobile{display:block;position:relative;margin-bottom:12px}
+.lc-mobile select{appearance:none;width:100%;background:#fbeaf0;color:var(--accent);font:650 .97rem/1.4 var(--font-sans),sans-serif;padding:14px 40px 14px 16px;border-radius:12px;border:0;text-overflow:ellipsis}
+.lc-mobile svg{position:absolute;right:14px;top:calc(50% - 9px);pointer-events:none;color:var(--accent)}
+.lc-head{flex-wrap:wrap;padding:24px 0 20px;gap:16px}
+.lectures .lc-head .action{padding:10px 15px}
+.lc-meta{font-size:.83rem;gap:6px}
+.lc-meta span+span:before{margin-right:6px}
+.lectures .lc-list button{padding:16px 14px;gap:8px;font-size:.97rem}
+.lc-list button>small{display:none}
+.lc-topics{padding:10px 15px 14px 26px}
+.lc-list article{scroll-margin-top:128px}
+.lc-title{margin-top:20px}
+}

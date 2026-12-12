@@ -76,3 +76,59 @@
   .fp .targets-title button, .fp .targets-track ul[aria-hidden="true"] { display: none; }
   .targets-window { mask-image: none; overflow-x: auto; }
 }
+
+/* Keep both company rows in view. Let enlarged text grow naturally. */
+.studio.fp {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  height: min(950px, 100svh - 64px);
+  padding-block: clamp(10px, 2.6svh, 28px);
+  gap: clamp(14px, 3.3svh, 36px);
+}
+.fp .fp-hero { display: flex; align-items: center; margin: 0; min-height: min-content; }
+.fp .targets { padding: 0; }
+.fp .fp-copy { padding-block: 14px; }
+.fp .fp-copy h1 { font-size: clamp(48px, min(6.9vw, 10.4svh), 102px); margin-block: clamp(10px, 2svh, 24px); }
+.fp .fp-copy p { line-height: 1.45; margin: 10px 0 18px; }
+.fp .fp-copy small { margin-top: 14px; }
+@media (max-height: 760px) {
+  .studio.fp { gap: 2.3svh; padding-block: 1.8svh; }
+  .fp .targets-title { margin-bottom: 7px; }
+  .targets-track + .targets-track { margin-top: 7px; }
+  .fp .fp-copy p { font-size: 1rem; margin: 8px 0 14px; }
+  .fp .fp-copy small { margin-top: 10px; }
+  .fp .action { padding: 12px 18px; }
+}
+@media (max-width: 760px) and (min-height: 501px) {
+  .fp .fp-hero { flex-direction: column; align-items: stretch; }
+  .fp .fp-copy { padding: clamp(16px, 3svh, 32px) clamp(16px, 5vw, 28px) 0; }
+  .fp .fp-copy h1 { font-size: min(12vw, 7.5svh); margin-block: 1.6svh; }
+  .fp .fp-copy p { font-size: clamp(14px, 1.95svh, 17px); max-width: 100%; }
+  .fp .fp-copy small { font-size: 13px; }
+  .fp .fp-art { position: relative; flex: 1 0 72px; height: 0; min-height: 72px; margin-top: 6px; }
+}
+@media (max-height: 650px) {
+  .fp .fp-copy small { display: none; }
+  .fp .fp-copy p { font-size: 14px; margin: 6px 0 10px; }
+  .fp .fp-copy h1 { margin-block: 8px; }
+  .fp .fp-copy .overline { font-size: 10px; }
+  .fp .targets-track li { font-size: 17px; }
+  .fp .targets-track li:nth-child(even) { font-size: 19px; }
+}
+@media (max-height: 560px) {
+  .fp .fp-copy p { display: none; }
+  .fp .fp-copy h1 { margin-bottom: 14px; }
+}
+@media (max-height: 500px) {
+  .studio.fp { padding: 4px 14px; gap: 6px; }
+  .fp .fp-hero { border-radius: 16px; }
+  .fp .fp-copy { padding: 6px 14px; max-width: 70%; }
+  .fp .fp-copy .overline { display: none; }
+  .fp .fp-copy h1 { font-size: min(8vw, 10svh); margin: 0 0 8px; }
+  .fp .fp-art { height: 100%; width: 54%; mask-image: linear-gradient(90deg,transparent,black 40%); }
+  .fp .action { padding: 8px 14px; font-size: 13px; }
+  .fp .targets-title { margin-bottom: 0; }
+  .fp .targets-title h2 { font-size: 10px; }
+  .targets-track + .targets-track { margin-top: 2px; }
+}

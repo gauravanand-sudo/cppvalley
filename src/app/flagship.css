@@ -53,7 +53,7 @@
 .fp .fp-hero { margin-bottom: clamp(24px, 3vw, 38px); }
 .fp .targets { margin: 0; padding-bottom: 32px; }
 .targets-title { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; }
-.fp .targets-title h2 { margin: 0; color: #8c173b; font-size: 12px; font-weight: 700; line-height: 1.5; text-transform: uppercase; letter-spacing: .1em; }
+.fp .targets-title h2 { margin: 0; text-wrap: balance; color: #8c173b; font-size: 12px; font-weight: 700; line-height: 1.5; text-transform: uppercase; letter-spacing: .1em; }
 .fp .targets-title button { display: grid; place-items: center; flex: none; width: 30px; height: 30px; padding: 0; color: #8c173b; border: 1px solid #ead7dc; background: transparent; border-radius: 50%; cursor: pointer; }
 .fp .targets-title button:hover { background: #ffeaf0; }
 .targets-window { overflow: hidden; mask-image: linear-gradient(90deg, transparent, black 7%, black 93%, transparent); }
@@ -102,7 +102,7 @@
 }
 @media (max-width: 760px) and (min-height: 501px) {
   .fp .fp-hero { flex-direction: column; align-items: stretch; }
-  .fp .fp-copy { padding: clamp(16px, 3svh, 32px) clamp(16px, 5vw, 28px) 0; }
+  .fp .fp-copy { padding: clamp(16px, 3svh, 32px) clamp(16px, 5vw, 28px) 14px; }
   .fp .fp-copy h1 { font-size: min(12vw, 7.5svh); margin-block: 1.6svh; }
   .fp .fp-copy p { font-size: clamp(14px, 1.95svh, 17px); max-width: 100%; }
   .fp .fp-copy small { font-size: 13px; }

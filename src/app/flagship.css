@@ -35,3 +35,16 @@
 .studio-pad li{line-height:1.6;margin-bottom:6px}
 @media(max-width:960px){.fp-copy{max-width:70%}.fp-art{width:53%;mask-image:linear-gradient(90deg,transparent,black 52%)}.fp-start>div{gap:10px}.fp-start a{padding:17px}}
 @media(max-width:760px){.fp-start>div,.fp-unit{grid-template-columns:1fr}.fp .fp-hero{margin-bottom:28px}.fp .fp-start{margin:30px 0}.fp-copy{max-width:none;padding:30px 22px 165px}.fp .fp-copy h1{font-size:clamp(2.8rem,12vw,4.8rem);margin:16px 0}.fp .fp-copy p{font-size:1rem}.fp-art{height:160px;width:100%;mask-image:linear-gradient(transparent,#000 16%)}.fp-copy small{font-size:.81rem}.fp .action{padding:13px 15px}.fp-unit{padding:18px;gap:20px}.fp .syllabus summary{padding:16px;gap:10px}.fp-check{margin:10px;padding:16px}.studio.fp{padding-top:15px}}
+
+.subjects>div{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin:22px 0 40px}
+.subjects a{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:18px 0;border-bottom:1px solid #e8e0e5}
+.subjects a small{font-weight:400;white-space:nowrap}
+.fp .syllabus .topic-list{scroll-margin-top:100px;border-bottom:1px solid #eee4e8;padding:0}
+.fp .syllabus .topic-list summary{background:white;padding:14px 4px;font-size:.98rem;gap:10px;line-height:1.45}
+.fp .syllabus .topic-list[open] summary{color:var(--accent)}
+.fp .syllabus .topic-list ul{margin:0;padding-left:22px}
+.fp .syllabus .topic-list li{padding:4px;font-size:.94rem;overflow-wrap:anywhere}
+.fp .syllabus .topic-list p{background:#faf7f8;padding:14px;font-size:.94rem;border-radius:10px}
+.fp .fp-unit{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.fp-unit>div{min-width:0;overflow-wrap:anywhere}
+@media(max-width:760px){.subjects>div,.fp .fp-unit{grid-template-columns:1fr}}

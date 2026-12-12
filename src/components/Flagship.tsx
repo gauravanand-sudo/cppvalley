@@ -30,21 +30,17 @@ export function Flagship({home=false}:{home?:boolean}){
      <Link className="action" href={home?"/courses/hft":"#guided"}>{home?"Explore the course":"Join the waitlist"}</Link>
      <Link href={home?"/courses/hft#guided":"#syllabus"}>{home?"Join the waitlist":"Browse syllabus"}</Link>
     </div>
-    <small>{modules.length} modules · {modules.flatMap(m=>m.lessons).length} planned video lessons</small>
+    <small>{modules.length} subjects · {modules.flatMap(m=>m.lessons).length} planned video lessons</small>
    </div>
  </section>;
 }
 
-export function PathLinks(){
- return <section className="fp-start">
-  <span className="overline">One course · Three starting points</span>
-  <h2>Where should you begin?</h2>
-  <div>{[
-   ["New to C++","Start with compilation, types and functions. Write your first tested solution.",1],
-   ["Working developer","Comfortable with arrays and complexity? Test your knowledge of ownership and object lifetime.",3],
-   ["Experienced in C++","If you can explain allocation and invalidation, start by diagnosing a latency spike.",5]
-  ].map(([name,body,n])=><Link key={name} href={"/courses/hft?module="+n+"#syllabus"}>
-   <strong>{name}</strong><p>{body}</p><span>Start at module 0{n}</span>
+export function SubjectLinks(){
+ return <section className="subjects">
+  <span className="overline">HFT C++ Engineering</span>
+  <h2>Browse by subject</h2>
+  <div>{courses.hft.modules.map((m,i)=><Link key={m.name} href={"/courses/hft?module="+(i+1)+"#syllabus"}>
+   <span>{m.name}</span><small>{m.lessons.length} lessons</small>
   </Link>)}</div>
  </section>;
 }

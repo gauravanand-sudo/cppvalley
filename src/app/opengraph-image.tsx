@@ -22,10 +22,10 @@ export default function Image() {
         <div style={{ fontSize: 32, fontWeight: 800, color: "#ffabc1" }}>cppvalley</div>
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
           <div style={{ fontSize: 76, lineHeight: 0.96, letterSpacing: -3.2, fontWeight: 850, maxWidth: 960 }}>
-            HFT C++ & AI Systems
+            HFT C++ Engineering
           </div>
           <div style={{ fontSize: 34, color: "#f5cad7", maxWidth: 940 }}>
-            Video courses for systems engineers
+            Flagship video course · CppValley
           </div>
         </div>
         <div style={{ display: "flex", gap: 16, fontSize: 24, color: "#ffabc1" }}>

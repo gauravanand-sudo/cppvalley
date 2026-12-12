@@ -5,9 +5,51 @@ type Course = { title:string; intro:string; audience:string; modules:{name:strin
 export const courses: Record<Track,Course> = {
   "hft": {
     "title": "HFT C++ Engineering",
-    "intro": "Learn how C++ object lifetimes, CPU caches and memory ordering shape the path from market data to an order.",
-    "audience": "For C++ developers preparing for low-latency systems interviews.",
+    "intro": "From your first C++ program to the design of a low-latency trading system.",
+    "audience": "For students, working developers and experienced C++ engineers.",
     "modules": [
+      {
+        "name": "C++ from the first compile",
+        "lessons": [
+          {
+            "id": "cpp-1-1",
+            "title": "From source file to executable"
+          },
+          {
+            "id": "cpp-1-2",
+            "title": "Values, types and integer overflow"
+          },
+          {
+            "id": "cpp-1-3",
+            "title": "Loops, functions and boundary tests"
+          },
+          {
+            "id": "cpp-1-4",
+            "title": "Turning a problem statement into a test"
+          }
+        ]
+      },
+      {
+        "name": "Algorithms under interview pressure",
+        "lessons": [
+          {
+            "id": "cpp-2-1",
+            "title": "Time, space and hidden allocations"
+          },
+          {
+            "id": "cpp-2-2",
+            "title": "Two pointers and sorted ranges"
+          },
+          {
+            "id": "cpp-2-3",
+            "title": "Hash tables, collisions and duplicate keys"
+          },
+          {
+            "id": "cpp-2-4",
+            "title": "Trees, heaps and graph traversal"
+          }
+        ]
+      },
       {
         "name": "Ownership and lifetime",
         "lessons": [
@@ -30,28 +72,28 @@ export const courses: Record<Track,Course> = {
         ]
       },
       {
-        "name": "Modern C++ under the hood",
+        "name": "Modern C++ and memory layout",
         "lessons": [
           {
-            "id": "hft-2-1",
-            "title": "What survives a coroutine suspension?"
+            "id": "hft-2-3",
+            "title": "Vector growth and iterator invalidation"
           },
           {
             "id": "hft-2-2",
             "title": "Choosing between flat_map and map"
           },
           {
-            "id": "hft-2-3",
-            "title": "Vector growth and iterator invalidation"
-          },
-          {
             "id": "hft-2-4",
             "title": "Virtual dispatch and type erasure"
+          },
+          {
+            "id": "hft-2-1",
+            "title": "What survives a coroutine suspension?"
           }
         ]
       },
       {
-        "name": "CPU and Linux performance",
+        "name": "CPU performance and measurement",
         "lessons": [
           {
             "id": "hft-3-1",
@@ -72,11 +114,36 @@ export const courses: Record<Track,Course> = {
         ]
       },
       {
-        "name": "Concurrent C++",
+        "name": "Linux and network programming",
+        "lessons": [
+          {
+            "id": "cpp-6-1",
+            "title": "Processes, virtual memory and page faults"
+          },
+          {
+            "id": "cpp-6-2",
+            "title": "TCP framing and partial reads"
+          },
+          {
+            "id": "cpp-6-3",
+            "title": "UDP multicast, loss and sequence numbers"
+          },
+          {
+            "id": "cpp-6-4",
+            "title": "Nonblocking I/O with epoll"
+          }
+        ]
+      },
+      {
+        "name": "Concurrency and the memory model",
         "lessons": [
           {
             "id": "hft-4-1",
             "title": "Thread lifetime and safe shutdown"
+          },
+          {
+            "id": "cpp-7-2",
+            "title": "Locks, deadlocks and condition variables"
           },
           {
             "id": "hft-4-2",
@@ -85,52 +152,153 @@ export const courses: Record<Track,Course> = {
           {
             "id": "hft-4-3",
             "title": "What acquire and release actually guarantee"
-          },
-          {
-            "id": "hft-4-4",
-            "title": "Publishing data through an SPSC ring buffer"
           }
         ]
       },
       {
-        "name": "Exchange mechanics",
+        "name": "Lock-free communication",
         "lessons": [
+          {
+            "id": "hft-4-4",
+            "title": "Publishing data through an SPSC ring buffer"
+          },
+          {
+            "id": "cpp-8-2",
+            "title": "Linearization points and progress guarantees"
+          },
+          {
+            "id": "cpp-8-3",
+            "title": "ABA, reclamation and immutable snapshots"
+          },
+          {
+            "id": "cpp-8-4",
+            "title": "From one producer to many"
+          }
+        ]
+      },
+      {
+        "name": "Software design for C++ roles",
+        "lessons": [
+          {
+            "id": "cpp-9-1",
+            "title": "Interfaces, policies and dependency boundaries"
+          },
+          {
+            "id": "cpp-9-2",
+            "title": "Subscriptions and callback lifetime"
+          },
+          {
+            "id": "cpp-9-3",
+            "title": "Command history, undo and exception safety"
+          },
+          {
+            "id": "cpp-9-4",
+            "title": "Thread-safe configuration and shutdown"
+          }
+        ]
+      },
+      {
+        "name": "Market mechanics and matching",
+        "lessons": [
+          {
+            "id": "cpp-10-1",
+            "title": "Bids, asks, spreads and price ticks"
+          },
           {
             "id": "hft-5-1",
             "title": "Price and time priority in an order book"
+          },
+          {
+            "id": "cpp-10-3",
+            "title": "Cancels, amendments and partial executions"
+          },
+          {
+            "id": "cpp-10-4",
+            "title": "Fixed-point money and position arithmetic"
+          }
+        ]
+      },
+      {
+        "name": "Market data and order entry",
+        "lessons": [
+          {
+            "id": "hft-5-3",
+            "title": "Decoding binary messages safely"
           },
           {
             "id": "hft-5-2",
             "title": "Recovering from a market data gap"
           },
           {
-            "id": "hft-5-3",
-            "title": "Decoding binary messages safely"
-          },
-          {
             "id": "hft-5-4",
             "title": "Orders, acknowledgements and partial fills"
-          }
-        ]
-      },
-      {
-        "name": "Low-latency systems interviews",
-        "lessons": [
-          {
-            "id": "hft-6-1",
-            "title": "What happens to tail latency during a burst?"
           },
           {
             "id": "hft-6-2",
             "title": "Idempotency after a retry"
+          }
+        ]
+      },
+      {
+        "name": "Risk, routing and quantitative reasoning",
+        "lessons": [
+          {
+            "id": "cpp-12-1",
+            "title": "Position limits and outstanding orders"
           },
+          {
+            "id": "cpp-12-2",
+            "title": "Routing by price, cost and venue state"
+          },
+          {
+            "id": "cpp-12-3",
+            "title": "Conditional probability and expected fills"
+          },
+          {
+            "id": "cpp-12-4",
+            "title": "Reconciling a position after a disconnect"
+          }
+        ]
+      },
+      {
+        "name": "Low-latency architecture",
+        "lessons": [
           {
             "id": "hft-6-3",
             "title": "Where the tick-to-trade budget goes"
           },
           {
+            "id": "hft-6-1",
+            "title": "What happens to tail latency during a burst?"
+          },
+          {
+            "id": "cpp-13-3",
+            "title": "Packet paths, kernel bypass and CPU affinity"
+          },
+          {
             "id": "hft-6-4",
             "title": "Deterministic replay and recovery"
+          }
+        ]
+      },
+      {
+        "name": "The systems interview",
+        "lessons": [
+          {
+            "id": "cpp-14-1",
+            "title": "Clarify an ambiguous coding prompt"
+          },
+          {
+            "id": "cpp-14-2",
+            "title": "Debug unfamiliar C++ under a time limit"
+          },
+          {
+            "id": "cpp-14-3",
+            "title": "Design a resilient service on a whiteboard"
+          },
+          {
+            "id": "cpp-14-4",
+            "title": "Defend a performance decision with evidence"
           }
         ]
       }

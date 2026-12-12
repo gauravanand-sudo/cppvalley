@@ -13,7 +13,7 @@ export const metadata:Metadata={
 };
 export default function HftInterviewPrepPage(){
   return <><SiteHeader/><main className="cv-subpage"><div className="cv-shell">
-    <Link className="cv-focus-back" href="/courses/hft">← HFT C++ project</Link>
+    <Link className="cv-focus-back" href="/courses/hft">HFT C++ Engineering</Link>
     <header className="cv-focus-heading">
       <span className="cv-eyebrow">QUANT / HFT C++ · INTERVIEW BRIDGE</span>
       <h1>HFT interview readiness</h1>

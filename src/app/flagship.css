@@ -1,0 +1,37 @@
+.studio.fp{max-width:1190px;padding-top:28px}
+.studio .fp-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:26px;background:linear-gradient(115deg,#fff7f2,#ffe6cb);margin:0 0 56px}
+.fp-art{position:absolute;right:0;bottom:0;width:61%;height:100%;z-index:-1;mask-image:linear-gradient(90deg,transparent 0%,black 33%)}
+.fp-copy{padding:clamp(32px,5vw,66px);max-width:65%}
+.fp .fp-copy h1{font-size:clamp(3.6rem,6.9vw,6.35rem);line-height:.96;margin:24px 0;letter-spacing:-.075em}
+.fp .fp-copy h1 em{color:#a00e36;letter-spacing:-.065em}
+.fp-copy p{max-width:430px;color:#503b3a;font-size:1.13rem}
+.fp-copy small{display:block;margin-top:20px;font-weight:550}
+.fp .action{background:#a30838;padding:15px 23px;box-shadow:0 6px 16px #9d123221}
+.fp .fp-start{margin:48px 0}
+.fp-start>div{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:24px 0}
+.fp-start a{display:flex;flex-direction:column;align-items:flex-start;border:1px solid #ebdfe2;background:white;border-radius:18px;padding:24px;transition:transform .2s,border-color .2s}
+.fp-start a strong{font-size:1.15rem;color:#241920;letter-spacing:-.03em}
+.fp .fp-start a:hover{transform:translateY(-3px);border-color:#bf5e78;text-decoration:none}
+.fp-start a span{margin-top:auto}
+.fp-start a p{font-size:1rem;font-weight:400}
+.fp .fp-lessons{max-width:940px;margin:40px auto 65px}
+.fp-lessons>p{max-width:760px}
+.fp-meta{font-weight:650;font-size:.96rem;color:#9d1232}
+.fp-progress{margin:20px 0 26px}
+.fp-progress progress{margin-top:8px}
+.fp-unit{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:22px 30px 8px}
+.fp-unit h3{font-size:1.08rem;letter-spacing:-.02em;margin:0 0 8px}
+.fp .fp-unit ol{margin:0}
+.fp-unit>div>a{display:block;padding:8px 0;line-height:1.5}
+.fp-unit>div>a+h3{margin-top:18px}
+.fp-check{padding:22px;background:#faf7f8;border-radius:14px;margin:20px}
+.fp-check p{margin:8px 0;font-size:1rem}
+.fp-check label{display:flex;align-items:flex-start;gap:10px;cursor:pointer;margin-top:16px;font-size:.94rem;line-height:1.5}
+.fp-check input{flex:none;width:19px;height:19px;accent-color:#a30838;margin:1px 0}
+.fp .fp-check details{background:white;border-radius:12px;margin-top:12px}
+.fp .fp-check details summary{font-size:.96rem;padding:14px}
+.fp .fp-check details p{padding:10px 16px}
+.fp .syllabus>details{scroll-margin-top:125px}
+.studio-pad li{line-height:1.6;margin-bottom:6px}
+@media(max-width:960px){.fp-copy{max-width:70%}.fp-art{width:53%;mask-image:linear-gradient(90deg,transparent,black 52%)}.fp-start>div{gap:10px}.fp-start a{padding:17px}}
+@media(max-width:760px){.fp-start>div,.fp-unit{grid-template-columns:1fr}.fp .fp-hero{margin-bottom:28px}.fp .fp-start{margin:30px 0}.fp-copy{max-width:none;padding:30px 22px 165px}.fp .fp-copy h1{font-size:clamp(2.8rem,12vw,4.8rem);margin:16px 0}.fp .fp-copy p{font-size:1rem}.fp-art{height:160px;width:100%;mask-image:linear-gradient(transparent,#000 16%)}.fp-copy small{font-size:.81rem}.fp .action{padding:13px 15px}.fp-unit{padding:18px;gap:20px}.fp .syllabus summary{padding:16px;gap:10px}.fp-check{margin:10px;padding:16px}.studio.fp{padding-top:15px}}

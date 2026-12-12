@@ -1,3 +1,4 @@
+import { curriculum } from "@/data/flagship";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -19,11 +20,11 @@ export default async function ProblemDetails({params}:Props){
  const {slug}=await params;const problem=getBankProblem(slug);if(!problem)notFound();
  const ready=getPracticeProblem(slug);
  if(ready){
-  const relatedLessons=lessonsForProblem(slug).map(lesson=>({
-    href:"/courses/"+lesson.courseSlug+"/lessons/"+lesson.slug,
-    title:lesson.title,
-    course:eliteCoursesBySlug.get(lesson.courseSlug)?.shortTitle||"C++ course",
-  }));
+  const relatedLessons=curriculum.flatMap((m,i)=>m.problems.some(p=>p.slug===slug)?[{
+    href:"/courses/hft?module="+(i+1)+"#syllabus",
+    title:m.name,
+    course:"HFT C++ Engineering",
+  }]:[]);
   return <><SiteHeader/><main className="pv-workspace-main cv-workspace-main"><PracticeWorkspace problem={ready} relatedLessons={relatedLessons}/></main></>;
  }
  const related=lessonsForProblem(slug);

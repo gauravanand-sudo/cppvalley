@@ -10,6 +10,7 @@ import "./platform.css";
 import "./brand-theme.css";
 import "./career-paths.css";
 import "./focus-ui.css";
+import "./studio.css";
 
 const sans = Inter({subsets:["latin"],variable:"--font-sans",display:"swap"});
 const display = Manrope({subsets:["latin"],variable:"--font-display",display:"swap"});
@@ -17,14 +18,14 @@ const adsenseClient = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
 export const metadata:Metadata={
   metadataBase:new URL("https://cppvalley.com"),
   applicationName:"CppValley",
-  title:{default:"CppValley — Quant/HFT C++ · CUDA/GPU · AI Systems & Architecture",template:"%s · CppValley"},
-  description:"Ten career-focused engineering courses in Quant/HFT C++, CUDA/GPU programming, AI inference infrastructure, RAG/agents and AI architecture, with original C++ coding practice.",
+  title:{default:"CppValley — HFT C++ & AI Systems Projects",template:"%s · CppValley"},
+  description:"Build a tick replay engine or an evaluated search service. Start with a free lab, daily tracker and coding practice.",
   keywords:["quant C++ interview","HFT software engineer","CUDA programming","GPU performance engineer","AI inference engineer","distributed AI systems","AI architect","C++ concurrency","low latency C++","LLM model serving"],
   authors:[{name:"CppValley",url:"https://www.youtube.com/@cppvalley"}],
   creator:"CppValley",publisher:"CppValley",
   alternates:{types:{"application/rss+xml":[{url:"https://cppvalley.com/rss.xml",title:"CppValley Engineering Notes"}]}},
-  openGraph:{title:"CppValley — Quant/HFT C++, CUDA & AI Systems",description:"Choose your path: trading infrastructure, GPU kernel engineering, inference systems or AI architecture.",url:"https://cppvalley.com",siteName:"CppValley",type:"website",images:[{url:"/opengraph-image",width:1200,height:630,alt:"CppValley"}]},
-  twitter:{card:"summary_large_image",title:"CppValley — Systems Engineering Career Paths",description:"Quant/HFT C++ · CUDA/GPU · AI Infrastructure · AI Architecture.",images:["/opengraph-image"]},
+  openGraph:{title:"CppValley — HFT C++ & AI Systems Projects",description:"Build a tick replay engine or an evaluated search service. Start with a free lab, daily tracker and coding practice.",url:"https://cppvalley.com",siteName:"CppValley",type:"website",images:[{url:"/opengraph-image",width:1200,height:630,alt:"CppValley"}]},
+  twitter:{card:"summary_large_image",title:"CppValley — HFT C++ & AI Systems Projects",description:"Build a tick replay engine or an evaluated search service. Start with a free lab, daily tracker and coding practice.",images:["/opengraph-image"]},
   robots:{index:true,follow:true},icons:{icon:"/favicon.svg",shortcut:"/favicon.svg"},
 };
 export const viewport:Viewport={themeColor:"#b01443",colorScheme:"light"};

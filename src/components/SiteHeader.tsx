@@ -6,10 +6,10 @@ import { AccountLink } from "@/components/AccountLink";
 import { BrandLockup } from "@/components/BrandLockup";
 
 const navigation = [
-  ["Career Paths", "/career-paths"],
-  ["Courses", "/courses"],
-  ["Practice", "/problems"],
-  ["Projects", "/projects"],
+  ["HFT C++", "/courses/hft"],
+  ["AI Systems", "/courses/ai"],
+  ["Coding & CP", "/problems"],
+  ["Videos", "/videos"],
 ] as const;
 
 export function SiteHeader() {

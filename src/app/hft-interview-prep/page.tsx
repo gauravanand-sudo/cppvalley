@@ -13,14 +13,14 @@ export const metadata:Metadata={
 };
 export default function HftInterviewPrepPage(){
   return <><SiteHeader/><main className="cv-subpage"><div className="cv-shell">
-    <Link className="cv-focus-back" href="/career-paths/quant-hft-cpp">← HFT career path</Link>
+    <Link className="cv-focus-back" href="/courses/hft">← HFT C++ project</Link>
     <header className="cv-focus-heading">
       <span className="cv-eyebrow">QUANT / HFT C++ · INTERVIEW BRIDGE</span>
       <h1>HFT interview readiness</h1>
       <p>Go beyond lessons and LeetCode. Practice designing, debugging, benchmarking and defending real systems for demanding C++ trading-infrastructure interviews.</p>
     </header>
     <div className="cv-hft-counts" aria-label="Preparation inventory">
-      <span><strong>4</strong> prerequisite courses</span>
+      
       <span><strong>{hftSkillLanes.length}</strong> interview skill lanes</span>
       <span><strong>{hftProjects.length}</strong> original project briefs</span>
       <span><strong>6</strong> mock interview formats</span>

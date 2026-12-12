@@ -18,6 +18,10 @@ export function AuthPanel(){
   const {data}=client.auth.onAuthStateChange((_event,session)=>setUser(session?.user||null));
   return ()=>data.subscription.unsubscribe();
  },[client]);
+ function destination(){
+   const id=new URLSearchParams(window.location.search).get("track");
+   return id==="hft"||id==="ai"?"/courses/"+id+"#guided":"/dashboard";
+ }
  async function submit(event:React.FormEvent<HTMLFormElement>){
   event.preventDefault();setError("");setMessage("");
   if(!client){setError("Authentication is not configured on this deployment.");return;}
@@ -25,13 +29,14 @@ export function AuthPanel(){
   setBusy(true);
   try {
    if(mode==="signup"){
-    const {data,error:e}=await client.auth.signUp({email,password,options:{emailRedirectTo:window.location.origin+"/dashboard"}});
+    const {data,error:e}=await client.auth.signUp({email,password,options:{emailRedirectTo:window.location.origin+destination()}});
     if(e)throw e;
+    if(data.session){window.location.assign(destination());return;}
     setMessage(data.session?"Account created. You can open your dashboard.":"Account created. Check your email for a confirmation link before signing in.");
    }else{
     const {error:e}=await client.auth.signInWithPassword({email,password});
     if(e)throw e;
-    window.location.assign("/dashboard");
+    window.location.assign(destination());
    }
   }catch(e){setError(e instanceof Error?e.message:"Could not complete authentication.");}
   finally{setBusy(false);}

@@ -1,3 +1,4 @@
+import { CareerTargets } from "./CareerTargets";
 import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -13,6 +14,7 @@ import { VideoSyllabus } from "./VideoSyllabus";
 export function StudioHome(){
  return <><SiteHeader/><main className="studio fp">
   <Flagship home/>
+  <CareerTargets/>
   <SubjectLinks/>
   <div className="studio-row ai"><div><span className="overline">Also in development</span><h2>AI Systems & Architecture</h2><p>Study GPU inference, retrieval and production AI design.</p></div><Link href="/courses/ai">View AI course</Link></div>
  </main><SiteFooter/></>;

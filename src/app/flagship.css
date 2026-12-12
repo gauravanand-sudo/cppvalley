@@ -48,3 +48,31 @@
 .fp .fp-unit{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
 .fp-unit>div{min-width:0;overflow-wrap:anywhere}
 @media(max-width:760px){.subjects>div,.fp .fp-unit{grid-template-columns:1fr}}
+
+/* Each track contains two identical lists. Move exactly one list per cycle. */
+.fp .fp-hero { margin-bottom: clamp(24px, 3vw, 38px); }
+.fp .targets { margin: 0 0 44px; padding-bottom: 30px; border-bottom: 1px solid #ebe3e6; }
+.targets-title { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; }
+.fp .targets-title h2 { margin: 0; color: #8c173b; font-size: 12px; font-weight: 700; line-height: 1.5; text-transform: uppercase; letter-spacing: .1em; }
+.fp .targets-title button { display: grid; place-items: center; flex: none; width: 30px; height: 30px; padding: 0; color: #8c173b; border: 1px solid #ead7dc; background: transparent; border-radius: 50%; cursor: pointer; }
+.fp .targets-title button:hover { background: #ffeaf0; }
+.targets-window { overflow: hidden; mask-image: linear-gradient(90deg, transparent, black 7%, black 93%, transparent); }
+.targets-track { display: flex; width: max-content; animation: target-drift 126s linear infinite; }
+.targets-track + .targets-track { margin-top: 13px; animation-direction: reverse; animation-duration: 82s; }
+.fp .targets-track ul { display: flex; margin: 0; padding: 0; list-style: none; }
+.fp .targets-track li { display: flex; align-items: center; white-space: nowrap; font-size: clamp(18px, 1.75vw, 25px); line-height: 1.35; font-weight: 700; letter-spacing: -.04em; color: #302932; }
+.fp .targets-track li:nth-child(even) { font-family: Georgia, serif; letter-spacing: -.025em; font-weight: 500; font-size: clamp(20px, 2vw, 28px); }
+.targets-track li::after { content: ""; width: 5px; height: 5px; background: #dc7985; margin: 0 clamp(17px, 2vw, 32px); transform: rotate(45deg); }
+.targets[data-paused="true"] .targets-track { animation-play-state: paused; }
+@media (hover: hover) { .targets-window:hover .targets-track { animation-play-state: paused; } }
+@keyframes target-drift { to { transform: translateX(-50%); } }
+@media (max-width: 600px) {
+  .fp .targets-title h2 { font-size: 10.5px; letter-spacing: .075em; }
+  .fp .targets { margin-bottom: 28px; padding-bottom: 22px; }
+  .targets-title { margin-bottom: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .targets-track { animation: none; }
+  .fp .targets-title button, .fp .targets-track ul[aria-hidden="true"] { display: none; }
+  .targets-window { mask-image: none; overflow-x: auto; }
+}

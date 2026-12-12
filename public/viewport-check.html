@@ -1,0 +1,5 @@
+<!doctype html><meta name="robots" content="noindex"><style>body{margin:0;display:flex;flex-wrap:wrap}iframe{border:0;transform-origin:0 0;transform:scale(.48)}</style><script>
+for(const [w,h] of [[1366,768],[390,740],[375,667],[320,568],[1024,600],[844,390],[768,1024],[1280,720],[360,640],[568,320],[1440,900],[390,844],[600,720]]){
+document.write('<div style="width:'+Math.ceil(w*.48)+'px;height:'+Math.ceil(h*.48+20)+'px"><div id="size'+w+'x'+h+'"></div><iframe width="'+w+'" height="'+h+'" src="/" title="'+w+'x'+h+'"></iframe></div>')}
+window.onload=()=>setInterval(()=>{for(let f of document.querySelectorAll("iframe")){let d=f.contentDocument;let bottom=d.querySelector(".targets-window")?.getBoundingClientRect().bottom;f.previousSibling.textContent=f.title+" bottom gap "+Math.floor(f.height-bottom)+" overflow "+(d.documentElement.scrollHeight-f.height)}},300)
+</script>
